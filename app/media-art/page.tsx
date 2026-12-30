@@ -21,7 +21,7 @@ const mediaProjects = [
     title: "Gravity Room EP.01",
     thumbnail: "/thumbnails/gravity-room.webp",
     videoUrl: "https://youtu.be/rGYjPK-_hOw",
-    description: "All Parts · AI Character Rendering",
+    description: "All Parts · Full AI Rendering",
   },
   {
     id: 3,
