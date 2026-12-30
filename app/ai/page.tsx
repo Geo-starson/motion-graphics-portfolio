@@ -7,6 +7,7 @@ const aiProjects = [
     title: "HOM-BOT – Roni vs Hope",
     thumbnail: "/thumbnails/hom-bot.webp",
     videoUrl: "https://youtube.com/shorts/RpBMoHApWoA",
+    description: "All Parts",
   },
   {
     id: 1,

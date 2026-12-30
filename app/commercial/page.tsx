@@ -112,6 +112,7 @@ const commercialProjects = [
     title: "리드인",
     thumbnail: "/thumbnails/read-in.webp",
     videoUrl: "https://youtu.be/ByeVHH-69Qw",
+    description: "3D Only",
   },
 ]
 

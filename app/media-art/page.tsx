@@ -14,30 +14,35 @@ const mediaProjects = [
     title: "Gravity Journey",
     thumbnail: "/thumbnails/gravity-journey.webp",
     videoUrl: "https://youtu.be/B6kN8zqa5cE",
+    description: "All Parts · AI Character Rendering",
   },
   {
     id: 2,
     title: "Gravity Room EP.01",
     thumbnail: "/thumbnails/gravity-room.webp",
     videoUrl: "https://youtu.be/rGYjPK-_hOw",
+    description: "All Parts · AI Character Rendering",
   },
   {
     id: 3,
     title: "신용회복위원회",
     thumbnail: "/thumbnails/ccrs.webp",
     videoUrl: "https://youtu.be/RZ1X5f-PhVk",
+    description: "Animation & FX",
   },
   {
     id: 4,
     title: "GARMIN",
     thumbnail: "/thumbnails/garmin.webp",
     videoUrl: "https://youtube.com/shorts/6MciZpGCW5s",
+    description: "All Parts",
   },
   {
     id: 5,
     title: "Sunrift",
     thumbnail: "/thumbnails/sunrift.webp",
     videoUrl: "https://youtube.com/shorts/-Rtf2hEaCN0",
+    description: "All Parts",
   },
 ]
 
