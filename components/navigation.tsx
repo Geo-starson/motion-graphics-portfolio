@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button"
 const navItems = [
   { name: "About", href: "/" },
   { name: "Commercial", href: "/commercial" },
+  { name: "Media Art & Anamorphic", href: "/media-art" },
   { name: "Artwork", href: "/artwork" },
   { name: "AI / R&D", href: "/ai" },
   { name: "Lecture", href: "/lecture" },
@@ -34,7 +35,7 @@ export function Navigation() {
           </div>
 
           {/* 가운데: 메뉴 */}
-          <div className="absolute left-1/2 transform -translate-x-1/2 hidden md:flex space-x-10">
+          <div className="absolute left-1/2 transform -translate-x-1/2 hidden lg:flex whitespace-nowrap gap-6 xl:gap-10">
             {navItems.map((item) => {
               return (
                 <Link
@@ -51,7 +52,7 @@ export function Navigation() {
           </div>
 
           {/* 모바일 햄버거 메뉴 */}
-          <div className="ham-btn md:hidden absolute right-0">
+          <div className="ham-btn lg:hidden absolute right-0">
             <Button
               variant="ghost"
               size="sm"
@@ -65,7 +66,7 @@ export function Navigation() {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden border-t border-white/10 bg-black/80 backdrop-blur-md">
+          <div className="lg:hidden border-t border-white/10 bg-black/80 backdrop-blur-md">
             <div className="py-4 space-y-2">
               {navItems.map((item) => {
                 return (

@@ -38,13 +38,6 @@ const commercialProjects = [
     description: "All Parts",
   },
   {
-    id: 6,
-    title: "KT-OOH",
-    thumbnail: "/thumbnails/KT-OOH.jpg",
-    videoUrl: "https://youtu.be/lYk-szrsYdA",
-    description: "Ainmation & Fx",
-  },
-  {
     id: 7,
     title: "LG-Roboking",
     thumbnail: "/thumbnails/LG-Roboking.jpg",
@@ -113,6 +106,12 @@ const commercialProjects = [
     thumbnail: "/thumbnails/Jongno.png",
     videoUrl: "https://youtu.be/CC81Zd9exVM",
     description: "Modeling, Lookdev, Anim(Main 캐릭터 제외), Fx, Comp",
+  },
+  {
+    id: 17,
+    title: "리드인",
+    thumbnail: "/thumbnails/read-in.webp",
+    videoUrl: "https://youtu.be/ByeVHH-69Qw",
   },
 ]
 

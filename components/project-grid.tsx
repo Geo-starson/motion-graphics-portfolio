@@ -4,8 +4,8 @@ interface Project {
   id: number
   title: string
   thumbnail: string
-  videoUrl: string
-  description: string
+  videoUrl?: string
+  description?: string
 }
 
 interface ProjectGridProps {
@@ -16,7 +16,16 @@ export function ProjectGrid({ projects }: ProjectGridProps) {
   return (
     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
       {projects.map((project) => (
-        <a key={project.id} href={project.videoUrl} target="_blank" rel="noopener noreferrer" className="group block">
+        <article key={project.id} className={project.videoUrl ? "group relative" : "relative"}>
+          {project.videoUrl && (
+            <a
+              href={project.videoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={project.title}
+              className="absolute inset-0 z-10 rounded-lg"
+            />
+          )}
           <div className="relative overflow-hidden rounded-lg bg-gray-800 aspect-[4/3] mb-4">
             <img
               src={project.thumbnail || "/placeholder.svg"}
@@ -30,8 +39,8 @@ export function ProjectGrid({ projects }: ProjectGridProps) {
           <h3 className="text-lg font-medium mb-2 text-white group-hover:text-gray-300 transition-colors">
             {project.title}
           </h3>
-          <p className="text-gray-400 text-sm">{project.description}</p>
-        </a>
+          {project.description && <p className="text-gray-400 text-sm">{project.description}</p>}
+        </article>
       ))}
     </div>
   )

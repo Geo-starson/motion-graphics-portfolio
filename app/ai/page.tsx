@@ -3,6 +3,12 @@ import { ProjectGrid } from "@/components/project-grid"
 
 const aiProjects = [
   {
+    id: 9,
+    title: "HOM-BOT – Roni vs Hope",
+    thumbnail: "/thumbnails/hom-bot.webp",
+    videoUrl: "https://youtube.com/shorts/RpBMoHApWoA",
+  },
+  {
     id: 1,
     title: "Ai_Media RnD",
     thumbnail: "/thumbnails/Ai_Media.png",
