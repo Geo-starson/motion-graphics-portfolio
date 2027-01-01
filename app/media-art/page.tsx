@@ -10,6 +10,13 @@ const mediaProjects = [
     description: "Animation & Fx",
   },
   {
+    id: 7,
+    title: "서울역 미디어아트 | 창 너머, 경계 없는 여행",
+    thumbnail: "/thumbnails/seoul-station.webp",
+    videoUrl: "https://youtu.be/zcrHx63cShw",
+    description: "2026 stART 코레일유통 미디어아트 청년작가 공모전 입상작 · 서울역 합성 시뮬레이션",
+  },
+  {
     id: 1,
     title: "Gravity Journey",
     thumbnail: "/thumbnails/gravity-journey.webp",
